@@ -1,10 +1,10 @@
 Summary:	A flexible log file rotation program for Apache
 Name:		cronolog
 Version:	1.6.2
-Release:	10
+Release:	11
 License: 	Apache License
 Group:		System/Servers
-URL: 		https://cronolog.org/
+URL: 		https://www.cronolog.org/
 Source0:	http://cronolog.org/download/%{name}-%{version}.tar.bz2
 # http://cronolog.org/patches/cronolog-jumbo-patch.txt
 Patch0:		cronolog-jumbo-patch.txt
